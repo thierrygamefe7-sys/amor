@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Homenagem para Minha Esposa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffdce0, #ffc1cc, #ffb6c1);
+      font-family: 'Open Sans', sans-serif;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+      background-attachment: fixed;
+    }
+
+    h1 {
+      font-size: 3.5em;
+      margin-bottom: 20px;
+      font-family: 'Great Vibes', cursive;
+      color: #fff;
+      text-shadow: 3px 3px 6px #d45d79;
+    }
+
+    .heart {
+      font-size: 2.5em;
+      animation: pulse 1s infinite;
+    }
+
+    .text-block {
+      margin: 30px auto;
+      font-size: 1.4em;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 800px;
+      box-shadow: 0 0 20px #ff8ca0;
+      line-height: 1.6;
+      font-weight: 500;
+    }
+
+    .emoji {
+      font-size: 2.2em;
+      margin: 15px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      background: #ff5e78;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #fff;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 40px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+
+    button:hover {
+      background: #ff3c5e;
+      transform: scale(1.05);
+    }
+
+    .love-message {
+      display: none;
+      font-size: 2em;
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      color: #fff;
+      animation: fadeIn 2s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 1.2em;
+      color: #fff;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💍 Minha Esposa, Meu Amor 💖</h1>
+
+  <div class="emoji">❤️💍👰🤵💑💒🌹</div>
+
+  <div class="text-block">
+    <p>Minha esposa, você é perfeita.</p>
+    <p>Mãe dos nossos filhos, meu alicerce, meu amor eterno.</p>
+    <p>Eu te amo com todas as forças do meu ser.</p>
+    <p>Você é minha, e tudo em você me encanta profundamente.</p>
+    <p>Mulher forte, guerreira, presente de Deus na minha vida.</p>
+    <p>Você é a razão do meu viver, todos os dias.</p>
+  </div>
+
+  <div class="emoji">💖💘💗💓💞💝</div>
+
+  <div class="text-block">
+    <p>Você é o amor da minha vida.</p>
+    <p>Meu coração bate por você em cada segundo.</p>
+    <p>Obrigado por ser essa mulher maravilhosa.</p>
+    <p>Te amo hoje, amanhã e para sempre, eternamente.</p>
+  </div>
+
+  <div class="emoji">👨‍👩‍👧‍👦💏💍</div>
+
+  <div class="heart">💖💖💖</div>
+
+  <button onclick="mostrarMensagem()">Clique aqui, meu amor 💌</button>
+
+  <div id="mensagem" class="love-message">Eu te amo, minha esposa! 💖</div>
+
+  <footer>
+    Feito com muito amor por quem mais te ama neste mundo. 💕
+  </footer>
+
+  <script>
+    function mostrarMensagem() {
+      const msg = document.getElementById('mensagem');
+      msg.style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
